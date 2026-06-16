@@ -1,0 +1,15 @@
+{
+  "name": "smm-discord-bot",
+  "version": "2.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "setup": "node src/deploy.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "axios": "^1.7.9",
+    "better-sqlite3": "^11.7.0",
+    "express": "^4.18.2"
+  }
+}
